@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Farmington Church Cleaning | Farmington MN</title>
+<meta name="description" content="Free quote in 60 seconds. Contact Farmington Church Cleaning — (866) 958-8773, Mon–Fri 8:30am–5:00pm. Written quote within one business day.">
+<link rel="canonical" href="https://churchcleaningfarmington.com/contact/">
+<meta property="og:title" content="Contact Farmington Church Cleaning | Farmington MN">
+<meta property="og:description" content="Free quote in 60 seconds. Contact Farmington Church Cleaning — (866) 958-8773, Mon–Fri 8:30am–5:00pm. Written quote within one business day.">
+<meta property="og:url" content="https://churchcleaningfarmington.com/contact/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/styles.css">
+</head><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Farmington Church Cleaning",
+  "telephone": "(866) 958-8773",
+  "email": "ops@thequotemasters.com",
+  "url": "https://churchcleaningfarmington.com/",
+  "openingHours": "Mo-Fr 08:30-17:00",
+  "areaServed": ["Farmington MN","Lakeville MN","Rosemount MN","Apple Valley MN","Empire Township MN","Castle Rock MN","Northfield MN","Elko New Market MN","Hastings MN"]
+}
+</script>
+<body>
+<header class="site-header">
+<div class="header-strapline">Serving Farmington and surrounding Dakota County communities — 22 years in business</div>
+<div class="header-main">
+<a href="/" class="brand-name">Farmington Church Cleaning<span>Church &amp; Worship Facility Cleaning — Farmington, MN</span></a>
+<div class="header-contact">
+<a href="tel:8669588773" class="header-phone">(866) 958-8773</a>
+<span class="header-hours">Mon–Fri 8:30am–5:00pm · Free written quote</span>
+</div>
+</div>
+</header>
+<nav class="site-nav" aria-label="Main navigation">
+<ul><li><a href="/">Home</a></li>
+<li><a href="/services/">Services</a></li>
+<li><a href="/service-areas/">Service Areas</a></li>
+<li><a href="/our-process/">Our Process</a></li>
+<li><a href="/pricing/">Pricing</a></li>
+<li><a href="/faq/">FAQ</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/request-a-quote/">Get a Quote</a></li>
+</ul>
+</nav>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> &rsaquo; <span>Contact</span></div></div>
+<div class="page-hero">
+<div class="page-hero-inner">
+<h1>Contact Farmington Church Cleaning</h1>
+<p>Phone, email, or the quote form below. We respond the next business day.</p>
+</div>
+</div>
+<div class="page-wrap">
+<section class="section">
+<div class="two-col">
+<div>
+<h2>Get in Touch</h2>
+<p>The fastest way to start is a phone call or the quote request form. We do not have a walk-in office — our crews serve facilities within 25 miles of Farmington and all coordination happens by phone and email.</p>
+
+<table>
+<tr><th>Method</th><th>Details</th></tr>
+<tr><td>Phone</td><td><a href="tel:8669588773">(866) 958-8773</a></td></tr>
+<tr><td>Email</td><td>ops@thequotemasters.com</td></tr>
+<tr><td>Hours</td><td>Mon–Fri 8:30am–5:00pm</td></tr>
+<tr><td>Quote response</td><td>Next business day</td></tr>
+</table>
+
+<p style="margin-top:20px">After 5pm and on weekends, the quote form is the best channel. We will call or email you the next business day. We do not offer 24-hour service or after-hours callbacks.</p>
+</div>
+<div>
+<h2>Service Area</h2>
+<p>We serve churches and faith facilities within 25 miles of Farmington, MN — including:</p>
+<ul class="feature-list">
+<li>Lakeville</li><li>Rosemount</li><li>Apple Valley</li><li>Empire Township</li><li>Castle Rock</li><li>Northfield</li><li>Elko New Market</li><li>Hastings</li>
+</ul>
+<p style="margin-top:16px">If your facility is outside this area, we will let you know on the call rather than waste your time.</p>
+</div>
+</div>
+</section>
+</div>
+<section class="quote-form-section">
+<div class="quote-form-inner">
+<h2>Request a Free Written Quote</h2>
+<p>Describe your facility and we will respond the next business day with a written scope and price.</p>
+<form class="quote-form" id="contact-form">
+<input type="text" name="name" placeholder="Your name" required>
+<input type="text" name="facility" placeholder="Church or facility name" required>
+<input type="tel" name="phone" placeholder="Phone number" required>
+<input type="email" name="email" placeholder="Email address" required>
+<textarea name="message" rows="4" placeholder="Brief description — facility size, service frequency, any specific areas of concern"></textarea>
+<button type="submit">Send Quote Request</button>
+</form>
+<p class="form-note">We respond the next business day, Mon–Fri. No automated callbacks.</p>
+</div>
+</section>
+<script>
+document.getElementById('contact-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const utmSource = new URLSearchParams(window.location.search).get('utm_source') || '';
+
+  const payload = {
+    zip: '55301',
+    customer: {
+      company_name: form.facility.value,
+      first_name: form.name.value,
+      last_name: 'Quote Request',
+      phone: form.phone.value,
+      email: form.email.value,
+      address: '',
+      service_address: '',
+      notes: form.message.value,
+    },
+    industry: 23,
+    number_of_quotes: '1',
+    utm_source: utmSource,
+  };
+
+  try {
+    const apiToken = 'Bearer REDACTED_CRM_API_TOKEN';
+    const response = await fetch('https://thequotemasters.com/crm_api/api.php?action=push_lead', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': apiToken,
+      },
+      body: JSON.stringify(payload),
+    });
+
+    if (response.ok || response.status === 201) {
+      window.location.href = '/thank-you/';
+    } else {
+      alert('Thank you for your interest. We will follow up shortly.');
+      window.location.href = '/thank-you/';
+    }
+  } catch (err) {
+    console.error('Lead submission error:', err);
+    alert('Thank you for your interest. We will follow up shortly.');
+    window.location.href = '/thank-you/';
+  }
+});
+</script>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-grid">
+<div class="footer-col">
+<h4>Farmington Church Cleaning</h4>
+<p>22 years serving Minnesota churches and faith communities. Licensed and insured.</p>
+<a href="tel:8669588773" class="footer-phone">(866) 958-8773</a>
+<p>ops@thequotemasters.com<br>Mon–Fri 8:30am–5:00pm</p>
+</div>
+<div class="footer-col">
+<h4>Services</h4>
+<ul><li><a href="/services/sanctuary-cleaning/">Sanctuary & Worship Space Cleaning</a></li>
+<li><a href="/services/fellowship-hall-cleaning/">Fellowship Hall & Kitchen Cleaning</a></li>
+<li><a href="/services/nursery-classroom-cleaning/">Nursery & Classroom Sanitizing</a></li><li><a href="/services/">All Services</a></li></ul>
+</div>
+<div class="footer-col">
+<h4>Service Areas</h4>
+<ul><li><a href="/service-areas/lakeville/">Lakeville</a></li>
+<li><a href="/service-areas/rosemount/">Rosemount</a></li>
+<li><a href="/service-areas/apple-valley/">Apple Valley</a></li>
+<li><a href="/service-areas/empire-township/">Empire Township</a></li>
+<li><a href="/service-areas/castle-rock/">Castle Rock</a></li>
+<li><a href="/service-areas/northfield/">Northfield</a></li>
+<li><a href="/service-areas/elko-new-market/">Elko New Market</a></li>
+<li><a href="/service-areas/hastings/">Hastings</a></li><li><a href="/service-areas/">All Areas</a></li></ul>
+</div>
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="/request-a-quote/">Request a Quote</a></li>
+<li><a href="/pricing/">Pricing</a></li>
+<li><a href="/our-process/">Our Process</a></li>
+<li><a href="/insured-and-bonded/">Insured &amp; Bonded</a></li>
+<li><a href="/faq/">FAQ</a></li>
+<li><a href="/about/">About Us</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>&copy; 2025 Farmington Church Cleaning · Farmington, MN · All rights reserved.</span>
+<span>(866) 958-8773 · ops@thequotemasters.com</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

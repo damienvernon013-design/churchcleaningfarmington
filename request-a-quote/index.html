@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Church Cleaning Quote — Farmington MN</title>
+<meta name="description" content="Free quote in 60 seconds. Insured crews serving Farmington MN churches since 2003. Request a written scope and price — (866) 958-8773.">
+<link rel="canonical" href="https://churchcleaningfarmington.com/request-a-quote/">
+<meta property="og:title" content="Request a Church Cleaning Quote — Farmington MN">
+<meta property="og:description" content="Free quote in 60 seconds. Insured crews serving Farmington MN churches since 2003. Request a written scope and price — (866) 958-8773.">
+<meta property="og:url" content="https://churchcleaningfarmington.com/request-a-quote/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/styles.css">
+</head><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Farmington Church Cleaning",
+  "telephone": "(866) 958-8773",
+  "email": "ops@thequotemasters.com",
+  "url": "https://churchcleaningfarmington.com/",
+  "openingHours": "Mo-Fr 08:30-17:00",
+  "areaServed": ["Farmington MN","Lakeville MN","Rosemount MN","Apple Valley MN","Empire Township MN","Castle Rock MN","Northfield MN","Elko New Market MN","Hastings MN"]
+}
+</script>
+<body>
+<header class="site-header">
+<div class="header-strapline">Serving Farmington and surrounding Dakota County communities — 22 years in business</div>
+<div class="header-main">
+<a href="/" class="brand-name">Farmington Church Cleaning<span>Church &amp; Worship Facility Cleaning — Farmington, MN</span></a>
+<div class="header-contact">
+<a href="tel:8669588773" class="header-phone">(866) 958-8773</a>
+<span class="header-hours">Mon–Fri 8:30am–5:00pm · Free written quote</span>
+</div>
+</div>
+</header>
+<nav class="site-nav" aria-label="Main navigation">
+<ul><li><a href="/">Home</a></li>
+<li><a href="/services/">Services</a></li>
+<li><a href="/service-areas/">Service Areas</a></li>
+<li><a href="/our-process/">Our Process</a></li>
+<li><a href="/pricing/">Pricing</a></li>
+<li><a href="/faq/">FAQ</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/request-a-quote/" class="active">Get a Quote</a></li>
+</ul>
+</nav>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> &rsaquo; <span>Request a Quote</span></div></div>
+<div class="page-hero">
+<div class="page-hero-inner">
+<h1>Request a Free Written Quote</h1>
+<p>Describe your facility and we will respond the next business day with a written scope and price for your review.</p>
+<a href="tel:8669588773" class="phone-inline">(866) 958-8773</a>
+</div>
+</div>
+<div class="page-wrap">
+<section class="section">
+<div class="two-col">
+<div>
+<h2>How the Quote Process Works</h2>
+<p>We do not send automated estimates. Every quote begins with a conversation about your facility — space types, square footage, service frequency, and any specific areas of concern your board has identified.</p>
+<p>From that conversation, we produce a written scope-of-work document that lists exactly what will be cleaned, how often, and at what price. Your facilities contact or trustee board can review it before any work begins. Nothing starts until you have signed off.</p>
+<p>Quote response time is the next business day for requests received before 5pm. Requests submitted after 5pm Friday are answered the following Monday morning.</p>
+
+<h2>What to Have Ready</h2>
+<ul class="feature-list">
+<li>Approximate square footage of spaces to be cleaned</li>
+<li>List of spaces — sanctuary, fellowship hall, kitchen, nursery, classrooms, offices</li>
+<li>Preferred cleaning frequency</li>
+<li>Any scheduling constraints — service times, event calendar conflicts</li>
+<li>Whether a certificate of insurance is required before your board approves</li>
+</ul>
+</div>
+<div>
+<h2>Prefer to Call?</h2>
+<div class="card">
+<p>Call us directly during business hours:</p>
+<a href="tel:8669588773" style="display:block; font-size:1.4rem; font-weight:bold; color:var(--primary); text-decoration:none; margin:8px 0;">(866) 958-8773</a>
+<p style="font-size:0.9rem; color:var(--text-muted)">Mon–Fri 8:30am–5:00pm<br>Mon–Fri response only. No 24-hour service.</p>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>Email</h3>
+<p>ops@thequotemasters.com</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<section class="quote-form-section">
+<div class="quote-form-inner">
+<h2>Request a Free Written Quote</h2>
+<p>Describe your facility and we will respond the next business day with a written scope and price.</p>
+<form class="quote-form" id="quote-form">
+<input type="text" name="name" placeholder="Your name" required>
+<input type="text" name="facility" placeholder="Church or facility name" required>
+<input type="tel" name="phone" placeholder="Phone number" required>
+<input type="email" name="email" placeholder="Email address" required>
+<textarea name="message" rows="4" placeholder="Brief description — facility size, service frequency, any specific areas of concern"></textarea>
+<button type="submit">Send Quote Request</button>
+</form>
+<p class="form-note">We respond the next business day, Mon–Fri. No automated callbacks.</p>
+</div>
+</section>
+<script>
+document.getElementById('quote-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const utmSource = new URLSearchParams(window.location.search).get('utm_source') || '';
+
+  const payload = {
+    zip: '55301',
+    customer: {
+      company_name: form.facility.value,
+      first_name: form.name.value,
+      last_name: 'Quote Request',
+      phone: form.phone.value,
+      email: form.email.value,
+      address: '',
+      service_address: '',
+      notes: form.message.value,
+    },
+    industry: 23,
+    number_of_quotes: '1',
+    utm_source: utmSource,
+  };
+
+  try {
+    const apiToken = 'Bearer REDACTED_CRM_API_TOKEN';
+    const response = await fetch('https://thequotemasters.com/crm_api/api.php?action=push_lead', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': apiToken,
+      },
+      body: JSON.stringify(payload),
+    });
+
+    if (response.ok || response.status === 201) {
+      window.location.href = '/thank-you/';
+    } else {
+      alert('Thank you for your interest. We will follow up shortly.');
+      window.location.href = '/thank-you/';
+    }
+  } catch (err) {
+    console.error('Lead submission error:', err);
+    alert('Thank you for your interest. We will follow up shortly.');
+    window.location.href = '/thank-you/';
+  }
+});
+</script>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-grid">
+<div class="footer-col">
+<h4>Farmington Church Cleaning</h4>
+<p>22 years serving Minnesota churches and faith communities. Licensed and insured.</p>
+<a href="tel:8669588773" class="footer-phone">(866) 958-8773</a>
+<p>ops@thequotemasters.com<br>Mon–Fri 8:30am–5:00pm</p>
+</div>
+<div class="footer-col">
+<h4>Services</h4>
+<ul><li><a href="/services/sanctuary-cleaning/">Sanctuary & Worship Space Cleaning</a></li>
+<li><a href="/services/fellowship-hall-cleaning/">Fellowship Hall & Kitchen Cleaning</a></li>
+<li><a href="/services/nursery-classroom-cleaning/">Nursery & Classroom Sanitizing</a></li><li><a href="/services/">All Services</a></li></ul>
+</div>
+<div class="footer-col">
+<h4>Service Areas</h4>
+<ul><li><a href="/service-areas/lakeville/">Lakeville</a></li>
+<li><a href="/service-areas/rosemount/">Rosemount</a></li>
+<li><a href="/service-areas/apple-valley/">Apple Valley</a></li>
+<li><a href="/service-areas/empire-township/">Empire Township</a></li>
+<li><a href="/service-areas/castle-rock/">Castle Rock</a></li>
+<li><a href="/service-areas/northfield/">Northfield</a></li>
+<li><a href="/service-areas/elko-new-market/">Elko New Market</a></li>
+<li><a href="/service-areas/hastings/">Hastings</a></li><li><a href="/service-areas/">All Areas</a></li></ul>
+</div>
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="/request-a-quote/">Request a Quote</a></li>
+<li><a href="/pricing/">Pricing</a></li>
+<li><a href="/our-process/">Our Process</a></li>
+<li><a href="/insured-and-bonded/">Insured &amp; Bonded</a></li>
+<li><a href="/faq/">FAQ</a></li>
+<li><a href="/about/">About Us</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>&copy; 2025 Farmington Church Cleaning · Farmington, MN · All rights reserved.</span>
+<span>(866) 958-8773 · ops@thequotemasters.com</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
