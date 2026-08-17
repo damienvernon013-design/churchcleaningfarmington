@@ -87,7 +87,7 @@
 
 ### Must Do (5 minutes)
 
-- [ ] Add `LEAD_API_TOKEN` to Vercel environment variables
+- [ ] Add `CRM_API_TOKEN` to Vercel environment variables
 - [ ] Test one quote form submission end-to-end
 - [ ] Confirm lead appears in CRM dashboard
 - [ ] Verify thank-you page redirects correctly

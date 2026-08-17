@@ -87,7 +87,7 @@
    - Go to Vercel dashboard > Project Settings > Environment Variables
    - Add variable:
      ```
-     LEAD_API_TOKEN = REDACTED_CRM_API_TOKEN
+     CRM_API_TOKEN = REDACTED_CRM_API_TOKEN
      ```
    - Redeploy to apply
 
@@ -153,7 +153,7 @@
 **CRM-QM API**:
 - Endpoint: `https://thequotemasters.com/crm_api/api.php`
 - Actions: `push_lead`, `get_lead_faq`
-- Token: [Stored in Vercel LEAD_API_TOKEN variable]
+- Token: [Stored in Vercel CRM_API_TOKEN variable]
 - Auth: Bearer token in Authorization header
 
 ### Contact Information (On Site)

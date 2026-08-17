@@ -93,7 +93,7 @@ All quote forms (homepage, `/request-a-quote/`, `/contact/`) POST to the CRM-QM 
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': `Bearer ${LEAD_API_TOKEN}`,
+          'Authorization': `Bearer ${CRM_API_TOKEN}`,
         },
         body: JSON.stringify(data),
       });
@@ -150,7 +150,7 @@ To enable:
 ### Required Env Variables (Vercel)
 
 ```
-LEAD_API_TOKEN=REDACTED_CRM_API_TOKEN
+CRM_API_TOKEN=REDACTED_CRM_API_TOKEN
 ```
 
 ### Pre-Launch Checklist
