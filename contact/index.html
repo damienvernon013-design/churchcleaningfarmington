@@ -119,17 +119,15 @@ document.getElementById('contact-form').addEventListener('submit', async (e) => 
   };
 
   try {
-    const apiToken = 'Bearer REDACTED_CRM_API_TOKEN';
-    const response = await fetch('https://thequotemasters.com/crm_api/api.php?action=push_lead', {
+    const response = await fetch('/api/submit-lead', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': apiToken,
       },
       body: JSON.stringify(payload),
     });
 
-    if (response.ok || response.status === 201) {
+    if (response.ok) {
       window.location.href = '/thank-you/';
     } else {
       alert('Thank you for your interest. We will follow up shortly.');

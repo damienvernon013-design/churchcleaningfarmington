@@ -85,10 +85,7 @@
 
 1. **Add to Vercel Environment**:
    - Go to Vercel dashboard > Project Settings > Environment Variables
-   - Add variable:
-     ```
-     CRM_API_TOKEN = REDACTED_CRM_API_TOKEN
-     ```
+   - Add variable `CRM_API_TOKEN` with the current CRM-QM API token (get a fresh value from the CRM provider — the previous token was rotated after being exposed publicly, see below)
    - Redeploy to apply
 
 2. **Test Lead Submission**:

@@ -68,7 +68,8 @@ All quote forms (homepage, `/request-a-quote/`, `/contact/`) POST to the CRM-QM 
   - `number_of_quotes`: "1"
   - `utm_source`: Tracked from URL params
 
-**Client-side Handler**: JavaScript attached to each form:
+**Client-side Handler**: Each form POSTs to the site's own `/api/submit-lead` serverless function (see `api/submit-lead.js`), which holds `CRM_API_TOKEN` server-side and proxies the request to the CRM. The browser never sees the token.
+
 ```html
 <script>
   const form = document.querySelector('.quote-form');
@@ -89,12 +90,9 @@ All quote forms (homepage, `/request-a-quote/`, `/contact/`) POST to the CRM-QM 
       utm_source: new URLSearchParams(window.location.search).get('utm_source') || '',
     };
     try {
-      const response = await fetch('https://thequotemasters.com/crm_api/api.php?action=push_lead', {
+      const response = await fetch('/api/submit-lead', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${CRM_API_TOKEN}`,
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
       });
       if (response.ok) {
@@ -150,8 +148,10 @@ To enable:
 ### Required Env Variables (Vercel)
 
 ```
-CRM_API_TOKEN=REDACTED_CRM_API_TOKEN
+CRM_API_TOKEN=<set in Vercel dashboard — Project Settings → Environment Variables, never commit this value>
 ```
+
+The token is only read server-side by `api/submit-lead.js`. It is never sent to the browser.
 
 ### Pre-Launch Checklist
 
